@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyHub</title>
+  <link rel="stylesheet" href="week1.css">
+</head>
+<body>
+
+  <header>
+    <h1>StudyHub</h1>
+    <p>Student Learning Resource Platform</p>
+    <nav>
+      <ul>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#notes">Study Notes</a></li>
+        <li><a href="#media">Media</a></li>
+        <li><a href="#notices">Notices</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="main-grid">
+    
+    <main>
+      <section id="courses">
+        <h2>Courses</h2>
+        <div class="course-grid">
+          <article class="card wide">
+            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600" alt="Laptop with code">
+            <h3>Web Development</h3>
+            <p>Learn HTML5, CSS3, Flexbox, and Grid.</p>
+            <a href="#notes">Open Notes</a>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=400" alt="Programming screen">
+            <h3>Programming</h3>
+            <p>Basics of logic, loops, and functions.</p>
+            <a href="#notes">Open Notes</a>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=400" alt="Server racks">
+            <h3>Databases</h3>
+            <p>Learn SQL tables and queries.</p>
+            <a href="#notes">Open Notes</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="notes">
+        <h2>Study Materials</h2>
+        <div class="notes-flex">
+          <div class="card">
+            <h3>HTML Guide</h3>
+            <p>Basic semantic tags list.</p>
+            <a href="#">Download PDF</a>
+          </div>
+          <div class="card">
+            <h3>CSS Guide</h3>
+            <p>Flexbox and Grid examples.</p>
+            <a href="#">Download PDF</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="media">
+        <h2>Multimedia</h2>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600" alt="Students in a computer lab">
+          <figcaption>Figure 1: Students working in the lab.</figcaption>
+        </figure>
+
+        <h3>Video Lesson</h3>
+        <video controls width="100%">
+          <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4">
+        </video>
+
+        <h3>Audio Summary</h3>
+        <audio controls>
+          <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        </audio>
+      </section>
+    </main>
+
+    <aside id="notices">
+      <h2>Notices</h2>
+      <ul>
+        <li>Workshop due Friday.</li>
+        <li>Lab session on Wednesday.</li>
+        <li>Push code to week1 branch.</li>
+      </ul>
+
+      <h2>Links</h2>
+      <ul>
+        <li><a href="https://developer.mozilla.org/" target="_blank">MDN Docs</a></li>
+        <li><a href="https://www.w3schools.com/" target="_blank">W3Schools</a></li>
+      </ul>
+    </aside>
+
+  </div>
+
+  <footer>
+    <p>© 2026 StudyHub</p>
+  </footer>
+
+</body>
+</html>
